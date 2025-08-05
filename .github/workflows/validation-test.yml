@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       tenant:
-        description: 'Tenant name'
+        description: "Tenant name"
         required: true
         type: string
 
