@@ -13,4 +13,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print tenant name
-        run: echo "Running validation for tenant: ${{ github.event.inputs.tenant }}"
+        run: echo "Running validation for tenant"
